@@ -1,6 +1,3 @@
-# PvZ Quality Enhanced Wide
-A edit of the PvZ Decompile/Reconstruction that adds MORE QoL features.
+# PvZ: ZomBullet
 
-# Credits:
-Electr0Gunner,
-Ultra Wide Expansion Team
+Very Hard version of PVZ, based on **Quality Enchanced** decompile.
